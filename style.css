@@ -1,0 +1,63 @@
+* {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-align: center;
+    color: #000;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background-image:url("moon.jpg");
+    background-size:cover;
+    background-position:center;
+}
+
+.container{
+    font-size: 14px;
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    text-align:center;
+    width:300px;
+}
+
+.container h2{
+    margin-bottom:20px;
+}
+
+label{
+    display:block;
+    text-align:left;
+    margin-top:15px;
+    font-weight:bold;
+}
+
+input{
+    text-align: left;
+    width:100%;
+    padding:10px;
+    margin:10px 0;
+}
+
+button{
+    width:30%;
+    padding:10px;
+    margin: 10px 0;
+    border-radius:6px;
+    background-color:#1877f2;
+    color:white;
+    border:none;
+    cursor:pointer;
+    transition: background 0.3s ease-in-out;
+}
+
+button:hover{
+    background-color:#0fd34a;
+}
+
+#error{
+    color:red;
+    font-size:14px;
+}
